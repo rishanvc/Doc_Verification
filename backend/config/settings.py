@@ -220,6 +220,7 @@ LOGGING = {
         "documents": {"handlers": ["console"], "level": "INFO"},
         "users": {"handlers": ["console"], "level": "INFO"},
     },
+    "payments": {"handlers": ["console"], "level": "INFO"},
 }
 
 

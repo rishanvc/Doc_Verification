@@ -18,6 +18,7 @@ urlpatterns = [
     path("api/documents/", include("documents.urls")),
     path("api/notifications/", include("notifications.urls")),
     path("api/activity/", include("activity_logs.urls")),
+    path("api/payments/", include("payments.urls")),
     # Admin (verification officer) APIs
     path("api/admin/", include("documents.admin_urls")),
     path("api/admin/", include("users.admin_urls")),

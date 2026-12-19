@@ -3,6 +3,7 @@ from datetime import date
 from django.conf import settings
 from rest_framework import serializers
 from payments.models import Payment
+from payments import fees
 
 from activity_logs.models import ActivityLog
 
@@ -102,6 +103,7 @@ class UserDocumentSerializer(serializers.ModelSerializer):
     file_type = serializers.SerializerMethodField()
     can_reupload = serializers.SerializerMethodField()
     can_delete = serializers.SerializerMethodField()
+    fee = serializers.SerializerMethodField()
 
     class Meta:
         model = Document
@@ -109,7 +111,7 @@ class UserDocumentSerializer(serializers.ModelSerializer):
             "id", "document_type", "document_type_display", "original_filename", "file_size", "file_type",
             "name_on_document", "document_number", "date_of_birth",
             "status", "status_display", "reject_reason", "reupload_count",
-            "uploaded_at", "updated_at", "reviewed_at", "can_reupload", "can_delete",
+            "uploaded_at", "updated_at", "reviewed_at", "can_reupload", "can_delete","fee",
         ]
         read_only_fields = fields
 
@@ -125,6 +127,9 @@ class UserDocumentSerializer(serializers.ModelSerializer):
     def get_can_delete(self, obj):
         has_paid = obj.payments.filter(status=Payment.Status.PAID).exists()
         return obj.status != Document.Status.APPROVED and not has_paid
+        
+    def get_fee(self, obj):
+        return fees.get_fee(obj.document_type)  # paise, for display only
 
 
 # --------------------------------------------------------------------------
