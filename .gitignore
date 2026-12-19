@@ -1,0 +1,25 @@
+# ---- Secrets: never commit these ----
+.env
+*.env.local
+
+# ---- Python / Django ----
+backend/venv/
+__pycache__/
+*.py[cod]
+backend/staticfiles/
+# Uploaded files: profile pictures and identity documents
+backend/media/
+backend/private_media/
+*.sqlite3
+
+# ---- Node / React ----
+node_modules/
+frontend/dist/
+
+# ---- Editors / OS ----
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.log

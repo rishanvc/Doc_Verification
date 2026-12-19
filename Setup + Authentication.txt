@@ -1,0 +1,96 @@
+﻿Document Verification System
+Tech Stack: React + Django + PostgreSQL
+🎯 Goal: Finish a professional beginner-safe main project in 26 days.
+📌 Cycle 1: Setup + Authentication
+Days 1–6
+________________
+
+
+Day 1 – Project Initialization
+Backend:
+* Create Django project
+* Create apps: users, documents
+* Install packages:
+   * django
+   * djangorestframework
+   * psycopg2
+   * corsheaders
+   * simplejwt
+Frontend:
+* Create React app using Vite
+* Install:
+   * axios
+   * react-router-dom
+   * tailwindcss
+Result:
+✅ Backend runs
+✅ Frontend runs
+ Day 2 – PostgreSQL + Base Structure
+Backend:
+* Connect PostgreSQL database
+* Create .env
+* Configure settings.py
+* Run migrations
+Frontend:
+* Create folders:
+components/
+pages/
+services/
+context/
+utils/
+Result:
+✅ DB connected
+✅ Clean structure ready
+ Day 3 – User Authentication Backend
+Create Custom User Model
+Fields:
+* Full name
+* Email
+* Profile Picture
+* Password
+* Role
+* Forgot Password
+APIs:
+/api/auth/register
+/api/auth/login
+
+
+Result:
+✅ User registration working
+✅ Login API working
+Day 4 – Frontend Auth UI
+Create Pages:
+* Login.jsx
+* Register.jsx
+Features:
+* Axios integration
+* Email OTP verification
+* Store JWT token
+* Redirect after login
+Result:
+✅ User can register/login from frontend
+
+
+ Day 5 – Admin Authentication
+Backend:
+* Create admin login API
+* Separate permissions
+Frontend:
+* Admin login page
+* Redirect admin dashboard
+Result:
+✅ Admin login ready
+
+
+
+
+Day 6 – Protected Routes + Review Day
+Frontend:
+* ProtectedRoute component
+* Restrict dashboard pages
+Review:
+* Fix auth bugs
+* Check login/logout
+* Token persistence
+Result:
+✅ Full authentication system complete

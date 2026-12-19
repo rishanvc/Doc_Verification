@@ -1,0 +1,71 @@
+﻿📌 Cycle 5: Final Production Ready
+Days 22–25
+________________
+
+
+Day 22 – Full Testing
+Check:
+* Register
+* Login
+* Upload
+* Review
+* Logout
+Result:
+✅ Stable system
+________________
+
+
+ Day 23 – Bug Fixing
+Fix:
+* JWT errors
+* Upload errors
+* UI issues
+* Validation issues
+________________
+
+
+ Day 24 – Deployment
+Backend:
+Deploy Django on Render / Railway
+Frontend:
+Deploy React on Vercel
+DB:
+Cloud PostgreSQL
+________________
+
+
+Day 25 – Final Branding Day
+Create:
+* README.md
+* GitHub screenshots
+* LinkedIn post
+* Resume project points
+________________
+
+
+📌 Day 26 – Buffer / Rescue / Polish Day
+Use if needed.
+________________
+
+
+Option A – Bug Rescue
+* CORS issue
+* Login issue
+* Deployment issue
+Option B – UI Polish
+* Better spacing
+* Better colors
+* Icons
+Option C – Resume Power Day
+* ATS resume update
+* GitHub cleanup
+* Portfolio update
+________________
+
+
+🔥 Final Output After 26 Days
+✅ Live deployed project
+✅ GitHub professional repo
+✅ Resume ready
+✅ LinkedIn ready
+✅ Python job-ready portfolio

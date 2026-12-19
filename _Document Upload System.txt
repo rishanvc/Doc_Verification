@@ -1,0 +1,133 @@
+﻿📌 Cycle 2: Document Upload System + OCR Verification
+Days 7–11
+________________
+
+
+ Day 7 – Document Model
+Backend
+Create document model with:
+* user
+* document_type
+* file
+* status
+* uploaded_at
+* extracted_text (OCR extracted data for admin verification)
+OCR Preparation
+Install OCR libraries:
+pip install pytesseract pillow
+Install Tesseract OCR Engine.
+Windows Setup
+Install Tesseract and add path:
+pytesseract.pytesseract.tesseract_cmd = r'C:\Program Files\Tesseract-OCR\tesseract.exe'
+Result
+✅ Document database ready
+✅ OCR support added for admin verification
+________________
+
+
+ Day 8 – Upload API + OCR Extraction
+APIs
+/api/documents/upload
+/api/documents/list
+Backend Features
+* File upload
+* Media settings
+* OCR text extraction from uploaded image
+* Save extracted text in database
+* OCR processed automatically after upload
+OCR Logic Example
+from PIL import Image
+import pytesseract
+
+
+image = Image.open(document.file.path)
+text = pytesseract.image_to_string(image)
+
+
+document.extracted_text = text
+document.save()
+OCR Workflow
+User uploads document
+       ↓
+Backend extracts text using OCR
+       ↓
+Extracted text saved in database
+       ↓
+Admin reviews extracted text
+Result
+✅ Backend upload ready
+✅ OCR image-to-text extraction working
+✅ Admin verification data prepared
+________________
+
+
+Day 9 – Upload UI (User Side)
+Frontend
+Create:
+UploadDocument.jsx
+Features
+* Select document type
+* File upload
+* Image/PDF preview
+* Submit form
+User Responsibilities
+Users can:
+* Upload documents
+* Preview uploaded files
+* Submit verification documents
+Important
+❌ OCR extracted text is NOT shown to users
+✅ OCR is reserved for admin verification panel
+Result
+✅ User upload system completed
+✅ Clean and professional upload workflow
+________________
+
+
+ Day 10 – My Documents Page
+Create Page
+Features
+* List uploaded documents
+* Show document preview
+* Show upload date
+* Show statuses:
+   * Pending
+   * Approved
+   * Rejected
+Status Tracking System
+Users can monitor:
+* Verification progress
+* Approval/rejection status
+Admin Side OCR Usage
+Admin can:
+* View uploaded document
+* View OCR extracted text
+* Compare extracted data
+* Approve or reject documents
+Result
+✅ Tracking system ready
+✅ Admin OCR verification system ready
+________________
+
+
+ Day 11 – Profile Page + Review
+Create
+* Profile page
+* Edit profile
+* Change password
+Review & Testing
+Test:
+* Upload flow
+* OCR extraction accuracy
+* File validation
+* Large image handling
+* Unsupported file checks
+Bug Fixes
+* Improve OCR accuracy
+* Resize images before OCR
+* Handle blurry uploads
+* Optimize document processing
+Result
+✅ User module completed
+✅ OCR verification integration completed
+✅ Admin verification workflow completed
